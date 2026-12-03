@@ -55,7 +55,7 @@ futures = { version = "0.3.15", default-features = false, features = ["std", "as
 # OpenTelemetry
 opentelemetry = "0.27.1"
 opentelemetry-otlp = { version = "0.27.0", features = ["grpc-tonic", "metrics"] }
-opentelemetry_sdk = { version = "0.27.1", features = ["metrics", "rt-tokio"] }
+opentelemetry_sdk = { version = "0.32.1", features = ["metrics", "rt-tokio"] }
 
 [profile.debug-fast]
 inherits = "release"
